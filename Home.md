@@ -18,7 +18,7 @@ The digital transmitter/receiver transfers up to 400 bits per second; is highly 
 
 The protocol (shown below) consists of four sequential parts:
 
-![digital protocol](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/wiring-diagram.png)
+![digital protocol](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/digital-protocol.png)
 
 ###### Sync Pulses
   - Send a series of synchronization pulses so the receiver can detect the transmission
@@ -56,7 +56,7 @@ The receiver definitions are located at src/rx_digital.h:
 
 An example using the digital transmitter/receiver is located in examples/digital-txrx. The clip below shows a demo of the example.
 
-![digital transmitter/receiver example demo](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/wiring-diagram.png)
+![digital transmitter/receiver example demo](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/digital_txrx.gif)
 
 The transmitter is at the top. The transmission indicator is on when transmitting.
 
@@ -70,7 +70,7 @@ The analog transmitter/receiver continuously sends two 8 bit values.
 
 The protocol (shown below) encodes data (a, b) in the rate and duty of each pulse:
 
-![analog protocol](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/wiring-diagram.png)
+![analog protocol](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/analog-protocol.png)
 
 ### Transmitter
 
@@ -105,7 +105,7 @@ The receiver definitions are located at src/rx_analog.h:
 
 An example using the analog transmitter/receiver is located in examples/analog-txrx. The clip below shows a demo of the example.
 
-![analog transmitter/receiver example demo](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/wiring-diagram.png)
+![analog transmitter/receiver example demo](https://github.com/Mikaburrie/txrx-chip-project/blob/main/img/analog_txrx.gif)
 
 The transmitter is at the top. The transmission indicator is on when transmitting.
 
