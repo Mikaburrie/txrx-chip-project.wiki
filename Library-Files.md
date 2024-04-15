@@ -1,5 +1,3 @@
-# Library Files
-
 ## tx_digital.h
 
 Defines a digital transmitter using pwm_output.h.
